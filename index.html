@@ -1,98 +1,346 @@
 <!DOCTYPE html>
 <html lang="ko">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="VWdyWmaOvpsFbvkEckcRRzLapM1Q6T26Gtv6S-TIg7Y">
-    <title>Daily Prompt | Mobile App Innovation</title>
-    <link rel="canonical" href="https://daily-prompt.com/">
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Outfit:wght@700;900&display=swap"
-        rel="stylesheet">
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="VWdyWmaOvpsFbvkEckcRRzLapM1Q6T26Gtv6S-TIg7Y">
+  <meta name="description" content="테슬라 오너를 위한 모바일 컴패니언 앱 스튜디오 Daily Prompt. DriveCluster for Tesla, Dashcam Viewer: for Tesla, MateDrive를 만나보세요.">
+  <title>Daily Prompt — Tesla Companion Apps</title>
+  <link rel="canonical" href="https://daily-prompt.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/assets/site.css">
 </head>
-
 <body>
-
-    <header>
-        <div class="container">
-            <nav>
-                <a href="#" class="logo">DAILY PROMPT</a>
-                <div class="nav-links">
-                    <!-- Language Switcher -->
-                    <button onclick="i18n.switchLanguage('ko')" class="lang-btn">🇰🇷 한국어</button>
-                    <button onclick="i18n.switchLanguage('en')" class="lang-btn">🇺🇸 English</button>
-                </div>
-            </nav>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>DAILY PROMPT</span>
+      </a>
+      <nav class="nav-links" data-nav-menu aria-label="Primary">
+        <a href="#apps" class="nav-link" data-i18n="nav.apps">앱 소개</a>
+        <a href="/drivecluster/" class="nav-link">DriveCluster</a>
+        <a href="/dashcam/" class="nav-link">Dashcam Viewer</a>
+        <a href="/MateDrive.html" class="nav-link">MateDrive</a>
+        <a href="#support" class="nav-link" data-i18n="nav.support">문의</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang-btn="ko" aria-pressed="true">KO</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
         </div>
-    </header>
+        <button type="button" class="mobile-menu-btn" data-nav-toggle aria-expanded="false" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-bg"></div>
-            <div class="container">
-                <h1 data-i18n="hero.title"><span>좋은 질문이 만드는</span><br>더 나은 모바일 서비스</h1>
-                <p data-i18n="hero.subtitle">'어떻게 하면 더 편할까?'라는 질문에 답하는 개발자들. 데일리 프롬프트가 당신의 아이디어를 완성합니다.</p>
-                <a href="#projects" class="cta-button" data-i18n="hero.cta">프로젝트 둘러보기</a>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <div class="container">
-                <span class="section-tag" data-i18n="projects.tag">Our Work</span>
-                <h2 class="section-title reveal" data-i18n="projects.title">Projects</h2>
-
-                <div class="projects-grid">
-                    <!-- Project 1: Tesla DashCam Viewer -->
-                    <div class="project-card reveal">
-                        <div class="project-info">
-                            <h3 class="project-title" data-i18n="projects.tesla.title">Tesla DashCam Viewer</h3>
-                            <p class="project-desc" data-i18n="projects.tesla.desc">테슬라 오너를 위한 전문 대시캠 뷰어 솔루션. USB 연결만으로 차량의 모든 데이터를 시각화합니다.</p>
-                            <ul class="project-features">
-                                <li>위치, 속도, 자율주행 유무 실시간 시각화</li>
-                                <li>페달 조작 게이지 및 차량 세부 정보 제공</li>
-                                <li>최대 6채널 영상 통합 및 합성 기능</li>
-                            </ul>
-                        </div>
-                        <div class="project-visual">
-                            <div class="img-container">
-                                <img src="images/tesla-4.jpg" alt="6-channel View" class="main-img">
-                            </div>
-                            <div class="img-container" style="margin-top: 20px;">
-                                <img src="images/tesla-5.jpg" alt="4-channel View" class="main-img">
-                            </div>
-                            <!-- Small floating screens -->
-                            <div class="iphone-screens" style="margin-top: 20px;">
-                                <img src="images/tesla-1.jpg" alt="Screen 1" class="iphone-img floating"
-                                    style="animation-delay: 0s;">
-                                <img src="images/tesla-2.jpg" alt="Screen 2" class="iphone-img floating"
-                                    style="animation-delay: 0.5s;">
-                                <img src="images/tesla-3.jpg" alt="Screen 3" class="iphone-img floating"
-                                    style="animation-delay: 1s;">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="container">
-            <p data-i18n="footer">&copy; 2026 Daily Prompt. Powered by Innovation.</p>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-center">
+          <span class="eyebrow" data-i18n="hero.eyebrow">Tesla Companion App Studio</span>
+          <h1 data-i18n-html="hero.title"><span class="hero-gradient">테슬라의 모든 주행을</span><br>더 선명하고 편하게</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            실제 테슬라 오너의 불편함에서 출발해 직접 만듭니다. 스마트폰 보조 계기판부터 블랙박스 USB 편집·암호 해제, TeslaMate 주행 기록까지 Daily Prompt의 테슬라 컴패니언 앱을 만나보세요.
+          </p>
+          <div class="btn-group">
+            <a href="/drivecluster/" class="btn btn-primary" data-i18n="hero.ctaCluster">DriveCluster 안내 보기</a>
+            <a href="/dashcam/" class="btn btn-secondary" data-i18n="hero.ctaDashcam">Dashcam Viewer 안내 보기</a>
+          </div>
         </div>
-    </footer>
 
-    <!-- Scripts -->
-    <script src="script.js"></script>
+        <div class="studio-showcase">
+          <a href="/drivecluster/" class="showcase-tile">
+            <img src="/images/drivecluster/classic-dashboard.jpg" alt="DriveCluster for Tesla classic circular instrument cluster">
+            <div class="showcase-label">
+              <div>
+                <strong>DriveCluster for Tesla</strong>
+                <span data-i18n="showcase.dc"> — 실시간 BLE 보조 계기판 · 내비 · 전비 그래프</span>
+              </div>
+              <span class="pill pill-blue">iOS · Android</span>
+            </div>
+          </a>
+          <a href="/dashcam/" class="showcase-tile">
+            <img src="/images/dashcam/hud-after.jpg" alt="Dashcam Viewer for Tesla 4-channel top-bar HUD export">
+            <div class="showcase-label">
+              <div>
+                <strong>Dashcam Viewer: for Tesla</strong>
+                <span data-i18n="showcase.cam"> — USB 멀티캠 · 암호 해제 · 상단 바 HUD 내보내기</span>
+              </div>
+              <span class="pill pill-emerald">iOS · Android</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="apps.eyebrow">Tesla Lineup</span>
+          <h2 data-i18n="apps.title">테슬라 오너를 위한 3가지 앱</h2>
+          <p data-i18n="apps.subtitle">차량과 직접 연결되는 실시간 주행 보조부터 사후 영상 확인·데이터 분석까지, 필요한 순간에 바로 쓸 수 있도록 설계했습니다.</p>
+        </div>
+
+        <div class="apps-stack">
+          <!-- App 1: DriveCluster for Tesla -->
+          <article class="app-card">
+            <div>
+              <div class="app-card-head">
+                <img src="/images/drivecluster/icon.png" alt="DriveCluster for Tesla icon" class="app-icon">
+                <div>
+                  <h3>DriveCluster for Tesla</h3>
+                  <p class="app-card-tagline" data-i18n="dc.tagline">동글 없이 바로 쓰는 스마트폰 보조 계기판</p>
+                </div>
+              </div>
+              <p class="app-card-desc" data-i18n="dc.desc">
+                별도의 OBD 동글이나 추가 장비 없이 차량과 블루투스(BLE)로 직접 연결해 속도, 기어, 배터리, 타이어 공기압, 전비 그래프와 내비게이션 정보를 실시간으로 표시합니다.
+              </p>
+              <ul class="check-list">
+                <li data-i18n="dc.f1">차량 BLE 직접 연결 — 기본 계기판·공기압은 별도 동글 불필요</li>
+                <li data-i18n="dc.f2">디지털·클래식 원형 계기판 스타일과 현재 주행 전비 그래프(iOS)</li>
+                <li data-i18n="dc.f3">순정 내비 목적지 연동 카카오내비·고속도로 휴게소 충전 현황(한국)</li>
+                <li data-i18n="dc.f4">선택형 TITA 송신기 연동으로 배터리·모터 온도 및 경고 확장</li>
+              </ul>
+              <div class="btn-group">
+                <a href="/drivecluster/" class="btn btn-primary btn-sm" data-i18n="common.learnMore">공식 안내·사용법</a>
+                <a href="https://apps.apple.com/kr/app/drivecluster-for-tesla/id6762794279" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.jasonkim.drivecluster" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Google Play</a>
+              </div>
+            </div>
+            <div class="app-card-media">
+              <img src="/images/drivecluster/trip-graph.jpg" alt="DriveCluster for Tesla circular gauge and current trip consumption graph">
+            </div>
+          </article>
+
+          <!-- App 2: Dashcam Viewer: for Tesla -->
+          <article class="app-card">
+            <div>
+              <div class="app-card-head">
+                <img src="/images/dashcam/icon.png" alt="Dashcam Viewer for Tesla icon" class="app-icon">
+                <div>
+                  <h3>Dashcam Viewer: for Tesla</h3>
+                  <p class="app-card-tagline" data-i18n="cam.tagline">테슬라 블랙박스 USB 멀티캠 뷰어 &amp; 편집기</p>
+                </div>
+              </div>
+              <p class="app-card-desc" data-i18n="cam.desc">
+                PC 없이 차량의 TeslaCam USB를 스마트폰에 바로 연결해 최대 6채널 영상을 동기 재생하고, 암호화된 블랙박스 영상 해제부터 상단 전용 바 HUD가 포함된 클립 내보내기까지 한 번에 처리합니다.
+              </p>
+              <ul class="check-list">
+                <li data-i18n="cam.f1">Recent·Saved·Sentry 멀티캠 동기 재생 및 주행 위치 지도 확인</li>
+                <li data-i18n="cam.f2">암호화된 TeslaCam 영상 해제 및 재생 (iOS · Android 모두 지원)</li>
+                <li data-i18n="cam.f3">영상을 가리지 않는 전용 상단 바 HUD 내보내기 (속도·기어·주행보조 상태)</li>
+                <li data-i18n="cam.f4">외부 녹음 음성 동기 재생 및 오디오 포함 클립 내보내기</li>
+              </ul>
+              <div class="btn-group">
+                <a href="/dashcam/" class="btn btn-primary btn-sm" data-i18n="common.learnMore">공식 안내·사용법</a>
+                <a href="https://apps.apple.com/kr/app/dashcam-viewer-for-tesla/id6758488182" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.jasonkim.tesladashcamviewer" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Google Play</a>
+              </div>
+            </div>
+            <div class="app-card-media">
+              <img src="/images/dashcam/hud-after.jpg" alt="Dashcam Viewer for Tesla 4-channel export with dedicated top-bar HUD">
+            </div>
+          </article>
+
+          <!-- App 3: MateDrive -->
+          <article class="app-card app-card-compact">
+            <div>
+              <div class="app-card-head">
+                <div>
+                  <h3>MateDrive</h3>
+                  <p class="app-card-tagline" data-i18n="mate.tagline">셀프 호스팅 TeslaMate 모바일 컴패니언</p>
+                </div>
+              </div>
+              <p class="app-card-desc" data-i18n="mate.desc">
+                직접 운영 중인 TeslaMate 서버의 주행 경로, 충전 통계, 배터리 열화 추이와 차량 상태를 깔끔한 네이티브 모바일 화면에서 확인합니다.
+              </p>
+              <div class="btn-group">
+                <a href="/MateDrive.html" class="btn btn-secondary btn-sm" data-i18n="mate.more">MateDrive 자세히 보기</a>
+                <a href="https://apps.apple.com/app/id6759969639" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">App Store</a>
+              </div>
+            </div>
+            <div class="app-card-media matedrive-media">
+              <img src="/images/matedrive.png" alt="MateDrive TeslaMate companion preview">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="why.eyebrow">Design Principles</span>
+          <h2 data-i18n="why.title">Daily Prompt가 앱을 만드는 방식</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+            </div>
+            <h3 data-i18n="why.p1Title">별도 장비 없는 직결 경험</h3>
+            <p data-i18n="why.p1Desc">차량 블루투스(BLE)와 USB 직접 연결을 우선으로 설계해, 복잡한 설치 없이 스마트폰만으로 바로 시작할 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 data-i18n="why.p2Title">기기 내 로컬 처리 중심</h3>
+            <p data-i18n="why.p2Desc">블랙박스 영상 재생·편집과 차량 BLE 데이터 표시는 사용자 기기에서 직접 처리하며 불필요한 외부 전송을 최소화합니다.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </div>
+            <h3 data-i18n="why.p3Title">오너 피드백 기반 빠른 개선</h3>
+            <p data-i18n="why.p3Desc">실제 도로와 커뮤니티에서 받은 피드백을 바탕으로 베타 테스트와 정기 업데이트를 빠르게 이어갑니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section section-tight section-border">
+      <div class="container">
+        <div class="callout callout-neutral" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px;">
+          <div>
+            <strong style="font-size:1.05rem; display:block; margin-bottom:4px;" data-i18n="support.title">지원 및 문의</strong>
+            <span data-i18n="support.desc">앱 사용 중 불편한 점이나 기능 제안은 각 앱의 진단정보 보내기 또는 이메일로 보내주세요.</span>
+          </div>
+          <div class="btn-group">
+            <a href="mailto:metalkih@me.com" class="btn btn-secondary btn-sm">metalkih@me.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="brand"><span class="brand-dot" aria-hidden="true"></span><span>DAILY PROMPT</span></a>
+          <p style="margin:10px 0 0; max-width:360px;" data-i18n="footer.about">테슬라 오너의 일상 주행을 더 편리하게 만드는 독립 모바일 앱 스튜디오입니다.</p>
+        </div>
+        <div class="footer-links">
+          <a href="/drivecluster/">DriveCluster</a>
+          <a href="/dashcam/">Dashcam Viewer</a>
+          <a href="/MateDrive.html">MateDrive</a>
+          <a href="https://drivecluster.daily-prompt.com/privacy" target="_blank" rel="noopener" data-i18n="footer.dcPrivacy">DriveCluster 개인정보처리방침</a>
+          <a href="/privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+          <a href="mailto:metalkih@me.com" data-i18n="footer.contact">이메일 문의</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Daily Prompt. All rights reserved.</span>
+        <span data-i18n="footer.disclaimer">Daily Prompt는 Tesla, Inc.와 제휴하거나 공식 보증을 받은 회사가 아닙니다.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.DP_TRANSLATIONS = {
+      ko: {
+        _title: "Daily Prompt — 테슬라 오너를 위한 컴패니언 앱",
+        _description: "테슬라 오너를 위한 모바일 컴패니언 앱 스튜디오 Daily Prompt. DriveCluster for Tesla, Dashcam Viewer: for Tesla, MateDrive를 만나보세요.",
+        "nav.apps": "앱 소개",
+        "nav.support": "문의",
+        "hero.eyebrow": "Tesla Companion App Studio",
+        "hero.title": "<span class=\"hero-gradient\">테슬라의 모든 주행을</span><br>더 선명하고 편하게",
+        "hero.lead": "실제 테슬라 오너의 불편함에서 출발해 직접 만듭니다. 스마트폰 보조 계기판부터 블랙박스 USB 편집·암호 해제, TeslaMate 주행 기록까지 Daily Prompt의 테슬라 컴패니언 앱을 만나보세요.",
+        "hero.ctaCluster": "DriveCluster 안내 보기",
+        "hero.ctaDashcam": "Dashcam Viewer 안내 보기",
+        "showcase.dc": " — 실시간 BLE 보조 계기판 · 내비 · 전비 그래프",
+        "showcase.cam": " — USB 멀티캠 · 암호 해제 · 상단 바 HUD 내보내기",
+        "apps.eyebrow": "Tesla Lineup",
+        "apps.title": "테슬라 오너를 위한 3가지 앱",
+        "apps.subtitle": "차량과 직접 연결되는 실시간 주행 보조부터 사후 영상 확인·데이터 분석까지, 필요한 순간에 바로 쓸 수 있도록 설계했습니다.",
+        "dc.tagline": "동글 없이 바로 쓰는 스마트폰 보조 계기판",
+        "dc.desc": "별도의 OBD 동글이나 추가 장비 없이 차량과 블루투스(BLE)로 직접 연결해 속도, 기어, 배터리, 타이어 공기압, 전비 그래프와 내비게이션 정보를 실시간으로 표시합니다.",
+        "dc.f1": "차량 BLE 직접 연결 — 기본 계기판·공기압은 별도 동글 불필요",
+        "dc.f2": "디지털·클래식 원형 계기판 스타일과 현재 주행 전비 그래프(iOS)",
+        "dc.f3": "순정 내비 목적지 연동 카카오내비·고속도로 휴게소 충전 현황(한국)",
+        "dc.f4": "선택형 TITA 송신기 연동으로 배터리·모터 온도 및 경고 확장",
+        "cam.tagline": "테슬라 블랙박스 USB 멀티캠 뷰어 & 편집기",
+        "cam.desc": "PC 없이 차량의 TeslaCam USB를 스마트폰에 바로 연결해 최대 6채널 영상을 동기 재생하고, 암호화된 블랙박스 영상 해제부터 상단 전용 바 HUD가 포함된 클립 내보내기까지 한 번에 처리합니다.",
+        "cam.f1": "Recent·Saved·Sentry 멀티캠 동기 재생 및 주행 위치 지도 확인",
+        "cam.f2": "암호화된 TeslaCam 영상 해제 및 재생 (iOS · Android 모두 지원)",
+        "cam.f3": "영상을 가리지 않는 전용 상단 바 HUD 내보내기 (속도·기어·주행보조 상태)",
+        "cam.f4": "외부 녹음 음성 동기 재생 및 오디오 포함 클립 내보내기",
+        "mate.tagline": "셀프 호스팅 TeslaMate 모바일 컴패니언",
+        "mate.desc": "직접 운영 중인 TeslaMate 서버의 주행 경로, 충전 통계, 배터리 열화 추이와 차량 상태를 깔끔한 네이티브 모바일 화면에서 확인합니다.",
+        "mate.more": "MateDrive 자세히 보기",
+        "common.learnMore": "공식 안내·사용법",
+        "why.eyebrow": "Design Principles",
+        "why.title": "Daily Prompt가 앱을 만드는 방식",
+        "why.p1Title": "별도 장비 없는 직결 경험",
+        "why.p1Desc": "차량 블루투스(BLE)와 USB 직접 연결을 우선으로 설계해, 복잡한 설치 없이 스마트폰만으로 바로 시작할 수 있습니다.",
+        "why.p2Title": "기기 내 로컬 처리 중심",
+        "why.p2Desc": "블랙박스 영상 재생·편집과 차량 BLE 데이터 표시는 사용자 기기에서 직접 처리하며 불필요한 외부 전송을 최소화합니다.",
+        "why.p3Title": "오너 피드백 기반 빠른 개선",
+        "why.p3Desc": "실제 도로와 커뮤니티에서 받은 피드백을 바탕으로 베타 테스트와 정기 업데이트를 빠르게 이어갑니다.",
+        "support.title": "지원 및 문의",
+        "support.desc": "앱 사용 중 불편한 점이나 기능 제안은 각 앱의 진단정보 보내기 또는 이메일로 보내주세요.",
+        "footer.about": "테슬라 오너의 일상 주행을 더 편리하게 만드는 독립 모바일 앱 스튜디오입니다.",
+        "footer.dcPrivacy": "DriveCluster 개인정보처리방침",
+        "footer.privacy": "개인정보처리방침",
+        "footer.contact": "이메일 문의",
+        "footer.disclaimer": "Daily Prompt는 Tesla, Inc.와 제휴하거나 공식 보증을 받은 회사가 아닙니다."
+      },
+      en: {
+        _title: "Daily Prompt — Companion Apps for Tesla Drivers",
+        _description: "Independent mobile studio building Tesla companion apps: DriveCluster for Tesla, Dashcam Viewer: for Tesla, and MateDrive.",
+        "nav.apps": "Apps",
+        "nav.support": "Support",
+        "hero.eyebrow": "Tesla Companion App Studio",
+        "hero.title": "<span class=\"hero-gradient\">Clearer, Smarter</span><br>Companion Apps for Tesla",
+        "hero.lead": "Built from real daily driving needs. Turn your phone into a direct-BLE instrument cluster, review and export encrypted TeslaCam USB footage with a clean top-bar HUD, and track your TeslaMate history.",
+        "hero.ctaCluster": "Explore DriveCluster",
+        "hero.ctaDashcam": "Explore Dashcam Viewer",
+        "showcase.dc": " — Direct BLE Cluster · Navigation · Trip Energy Graph",
+        "showcase.cam": " — Multi-Cam USB · Decryption · Top-Bar HUD Export",
+        "apps.eyebrow": "Tesla Lineup",
+        "apps.title": "Three Purpose-Built Tesla Apps",
+        "apps.subtitle": "From live cockpit telemetry while driving to multi-camera dashcam review and self-hosted trip analytics.",
+        "dc.tagline": "Smartphone Instrument Cluster Over Direct BLE",
+        "dc.desc": "Connect directly to your Tesla over Bluetooth Low Energy with no OBD dongle required. View speed, gear, battery, tire pressure, trip efficiency graphs, and navigation in one clear cockpit view.",
+        "dc.f1": "Direct Tesla BLE connection — no extra dongle required for core gauges or TPMS",
+        "dc.f2": "Digital & classic circular gauge styles plus current-trip consumption graph (iOS)",
+        "dc.f3": "Destination-synced KakaoNavi guidance & highway charger availability (Korea)",
+        "dc.f4": "Optional TITA transmitter support for battery/motor temperatures and alerts",
+        "cam.tagline": "Multi-Camera TeslaCam USB Viewer & Exporter",
+        "cam.desc": "Plug your TeslaCam USB drive directly into your phone to watch up to 6 synchronized cameras, decrypt encrypted clips, and export videos with an unobstructed top-bar telemetry HUD.",
+        "cam.f1": "Synchronized Recent, Saved, and Sentry playback with route map",
+        "cam.f2": "Built-in encrypted TeslaCam clip decryption on both iOS and Android",
+        "cam.f3": "Dedicated top-bar export HUD with speed, gear, pedals, and driver-assist status",
+        "cam.f4": "External recorded audio sync playback and optional audio export",
+        "mate.tagline": "Mobile Companion for Self-Hosted TeslaMate",
+        "mate.desc": "Monitor drives, charging sessions, battery health trends, and live vehicle status from your own TeslaMate instance in a fast native mobile UI.",
+        "mate.more": "Learn More About MateDrive",
+        "common.learnMore": "Official Guide",
+        "why.eyebrow": "Design Principles",
+        "why.title": "How Daily Prompt Builds Apps",
+        "why.p1Title": "Direct-to-Vehicle Simplicity",
+        "why.p1Desc": "Designed around direct vehicle BLE and USB connections so you can get started with just your phone and no extra hardware.",
+        "why.p2Title": "Local-First Privacy",
+        "why.p2Desc": "Dashcam playback, video export, and BLE cluster rendering run directly on your device to avoid unnecessary external uploads.",
+        "why.p3Title": "Owner-Driven Iteration",
+        "why.p3Desc": "Every release evolves from real-world road testing and community feedback through active betas and regular updates.",
+        "support.title": "Support & Feedback",
+        "support.desc": "Have a question, bug report, or feature request? Send diagnostics from inside each app or email us directly.",
+        "footer.about": "An independent mobile studio crafting practical companion apps for Tesla drivers.",
+        "footer.dcPrivacy": "DriveCluster Privacy Policy",
+        "footer.privacy": "Privacy Policy",
+        "footer.contact": "Contact",
+        "footer.disclaimer": "Daily Prompt is an independent developer and is not affiliated with or endorsed by Tesla, Inc."
+      }
+    };
+  </script>
+  <script src="/assets/site.js"></script>
 </body>
-
 </html>

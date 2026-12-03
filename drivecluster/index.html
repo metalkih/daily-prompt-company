@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DriveCluster for Tesla 공식 안내 페이지. 별도 동글 없이 iPhone·iPad·Android를 테슬라 블루투스 보조 계기판으로 사용하는 방법과 주요 기능을 안내합니다.">
+  <title>DriveCluster for Tesla — 공식 안내 및 사용 가이드 | Daily Prompt</title>
+  <link rel="canonical" href="https://daily-prompt.com/drivecluster/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>DAILY PROMPT</span>
+      </a>
+      <nav class="nav-links" data-nav-menu aria-label="Primary">
+        <a href="/" class="nav-link" data-i18n="nav.home">홈</a>
+        <a href="/drivecluster/" class="nav-link" aria-current="page">DriveCluster</a>
+        <a href="/dashcam/" class="nav-link">Dashcam Viewer</a>
+        <a href="#guide" class="nav-link" data-i18n="nav.guide">연결 가이드</a>
+        <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang-btn="ko" aria-pressed="true">KO</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="mobile-menu-btn" data-nav-toggle aria-expanded="false" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-split">
+        <div>
+          <div class="hero-app-head">
+            <img src="/images/drivecluster/icon.png" alt="DriveCluster for Tesla icon" class="app-icon">
+            <div>
+              <span class="eyebrow" data-i18n="hero.eyebrow">Tesla Direct-BLE Instrument Cluster</span>
+            </div>
+          </div>
+          <h1 data-i18n-html="hero.title"><span class="hero-gradient">DriveCluster</span><br>for Tesla</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            별도의 OBD 동글이나 TITA 장비 없이 스마트폰을 테슬라와 블루투스(BLE)로 직접 연결해 보조 계기판으로 사용합니다. 속도·기어·배터리·공기압부터 현재 주행 전비 그래프와 내비게이션 안내까지 한 화면에 담았습니다.
+          </p>
+          <div class="btn-group">
+            <a href="https://apps.apple.com/kr/app/drivecluster-for-tesla/id6762794279" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="hero.iosBtn">iOS App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.jasonkim.drivecluster" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="hero.androidBtn">Android Google Play</a>
+            <a href="https://testflight.apple.com/join/djkzWrV7" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" data-i18n="hero.betaBtn">iOS TestFlight 베타</a>
+          </div>
+          <div class="hero-meta">
+            <span class="pill pill-blue" data-i18n="meta.noDongle">동글 불필요 (BLE 직결)</span>
+            <span class="pill" data-i18n="meta.platforms">iPhone · iPad · Android</span>
+            <span class="pill pill-emerald" data-i18n="meta.tita">선택형 TITA 확장 지원</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="device-frame">
+            <img src="/images/drivecluster/classic-dashboard.jpg" alt="DriveCluster for Tesla classic circular dashboard">
+          </div>
+          <p class="frame-caption" data-i18n="hero.caption">iOS 클래식 원형 계기판 화면 (차량·주행 정보는 시연용 예시입니다)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Cluster Showcase -->
+    <section class="section section-border">
+      <div class="container" data-switcher>
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="styles.eyebrow">Cluster Views</span>
+          <h2 data-i18n="styles.title">주행 취향에 맞춘 계기판과 전비 그래프</h2>
+          <p data-i18n="styles.subtitle">가로·세로 화면을 모두 지원하며, iOS에서는 속도계를 길게 눌러 디지털·클래식 원형 스타일을 전환하고 ‘현재 주행’ 패널에서 거리별 전력 소비량 그래프를 확인할 수 있습니다.</p>
+        </div>
+
+        <div class="switcher-bar" role="tablist" aria-label="Dashboard style preview">
+          <button type="button" class="switcher-btn is-active" data-switch-target="classic" role="tab" aria-selected="true" data-i18n="styles.tabClassic">클래식 원형 계기판</button>
+          <button type="button" class="switcher-btn" data-switch-target="digital" role="tab" aria-selected="false" data-i18n="styles.tabDigital">디지털 계기판</button>
+          <button type="button" class="switcher-btn" data-switch-target="trip" role="tab" aria-selected="false" data-i18n="styles.tabTrip">현재 주행 전비 그래프</button>
+        </div>
+
+        <div class="switcher-panel" data-switch-panel="classic">
+          <div class="device-frame">
+            <img src="/images/drivecluster/classic-dashboard.jpg" alt="Classic circular speedometer view">
+          </div>
+          <p class="frame-caption" data-i18n="styles.capClassic">바늘이 움직이는 클래식 원형 계기판 — 가로 전체 화면 내비게이션에도 동일 스타일이 적용됩니다. (iOS · 시연용 예시)</p>
+        </div>
+
+        <div class="switcher-panel" data-switch-panel="digital" hidden>
+          <div class="device-frame">
+            <img src="/images/drivecluster/digital-dashboard.jpg" alt="Digital speedometer view">
+          </div>
+          <p class="frame-caption" data-i18n="styles.capDigital">시인성 높은 디지털 계기판과 좌·우 정보 패널 구성 (시연용 예시)</p>
+        </div>
+
+        <div class="switcher-panel" data-switch-panel="trip" hidden>
+          <div class="device-frame">
+            <img src="/images/drivecluster/trip-graph.jpg" alt="Current trip consumption graph">
+          </div>
+          <p class="frame-caption" data-i18n="styles.capTrip">현재 주행의 주행거리, 경과 시간, 평균 전비(Wh/km · km/kWh)와 거리별 전력 소비량 그래프 (iOS)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="features.eyebrow">Core Capabilities</span>
+          <h2 data-i18n="features.title">기본 BLE 기능과 선택형 확장을 명확히 구분합니다</h2>
+          <p data-i18n="features.subtitle">별도 장비 없이 차량 블루투스만으로 핵심 주행 정보를 모두 볼 수 있으며, 필요할 때 TITA 송신기로 센서 항목을 확장할 수 있습니다.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 12l4-3"/></svg>
+            </div>
+            <h3 data-i18n="feat.bleTitle">기본 BLE 계기판 (동글 불필요)</h3>
+            <p data-i18n="feat.bleDesc">속도, 기어(P/R/N/D), 배터리 잔량·주행 가능 거리, 방향지시등, 타이어 공기압(TPMS), 실내·실외 온도, 오토파일럿 상태를 차량 블루투스 직접 연결만으로 표시합니다.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </div>
+            <h3 data-i18n="feat.tripTitle">현재 주행·전비 그래프 (iOS)</h3>
+            <p data-i18n="feat.tripDesc">현재 주행의 거리, 경과 시간, 평균 전비와 거리별 전력 소비량 그래프를 제공합니다. 평균 이하(초록)·평균 초과(주황) 구간을 색으로 구분해 소비 흐름을 쉽게 읽을 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+            </div>
+            <h3 data-i18n="feat.naviTitle">내비게이션 &amp; 안전운전 안내</h3>
+            <p data-i18n="feat.naviDesc">한국에서는 차량 순정 내비 목적지를 전달받아 카카오내비가 별도로 경로를 탐색해 안내합니다. 목적지 없이도 전체 화면 안전운전·단속 카메라 안내를 사용할 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3 data-i18n="feat.chargeTitle">고속도로 휴게소 충전 현황 (iOS · 한국)</h3>
+            <p data-i18n="feat.chargeDesc">고속도로 주행 중 경로상 다음 휴게소의 NACS·DC콤보 충전기 가용 대수와 전체 대수를 확인하고, 휴게소를 펼쳐 사업자별 가용 대수와 충전 출력을 볼 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+            </div>
+            <h3 data-i18n="feat.layoutTitle">가로·세로 화면 · PiP · Live Activity</h3>
+            <p data-i18n="feat.layoutDesc">가로 2패널과 세로 상·하 패널 전환, 주간·야간·자동 화면 모드를 지원합니다. iPhone에서는 잠금 화면·Dynamic Island 실시간 현황(Live Activity)과 PiP를 활용할 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </div>
+            <h3 data-i18n="feat.titaTitle">선택형 TITA 송신기 연동</h3>
+            <p data-i18n="feat.titaDesc">기본 계기판과 공기압은 TITA 없이도 동작합니다. TITA 송신기를 함께 연결하면 배터리·모터·브레이크 온도와 후측방 경고음 등 추가 항목을 함께 표시할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highway Charging Visual Section -->
+    <section class="section section-border">
+      <div class="container hero-split">
+        <div>
+          <span class="eyebrow eyebrow-emerald" data-i18n="charge.eyebrow">Highway Charging · Korea (iOS)</span>
+          <h2 style="margin:14px 0 14px; font-family:var(--font-display); font-size:clamp(1.55rem, 2.8vw, 2.2rem); line-height:1.25;" data-i18n="charge.title">고속도로 다음 휴게소 충전기 현황을 주행 중에 바로</h2>
+          <p style="color:var(--text-secondary); margin:0 0 18px;" data-i18n="charge.desc">
+            카카오내비로 고속도로를 안내받을 때 경로상 휴게소의 NACS·DC콤보 가용 대수와 전체 대수를 요약 표시합니다. 휴게소 목록을 펼치면 사업자별 가용 대수와 충전 출력(kW)까지 확인할 수 있습니다.
+          </p>
+          <div class="callout callout-neutral" data-i18n="charge.note">
+            충전기 현황은 제공 데이터의 갱신 시점과 통신 상태에 따라 실제 현장과 차이가 있을 수 있으며, 유효 정보를 확인하기 어려운 경우 ‘미확인’으로 표시합니다.
+          </div>
+        </div>
+        <div class="portrait-pair">
+          <div>
+            <div class="device-frame">
+              <img src="/images/drivecluster/charging-summary.jpg" alt="Highway rest area charging summary">
+            </div>
+            <p class="frame-caption" data-i18n="charge.cap1">다음 휴게소 NACS·DC콤보 요약</p>
+          </div>
+          <div>
+            <div class="device-frame">
+              <img src="/images/drivecluster/charging-detail.jpg" alt="Highway rest area operator charging detail">
+            </div>
+            <p class="frame-caption" data-i18n="charge.cap2">사업자별 가용 대수·출력 상세</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Setup & Pairing Guide -->
+    <section id="guide" class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="guide.eyebrow">Quick Setup Guide</span>
+          <h2 data-i18n="guide.title">처음 연결하는 방법 (4단계)</h2>
+          <p data-i18n="guide.subtitle">차량과 스마트폰 블루투스를 직접 페어링하는 최초 1회 설정만 마치면 바로 계기판을 사용할 수 있습니다. 차량 근처에서 테슬라 NFC 키카드를 준비해주세요.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <span class="step-num">1</span>
+            <h3 data-i18n="guide.s1Title">앱 설치 · 권한 허용</h3>
+            <p data-i18n="guide.s1Desc">App Store 또는 Google Play에서 DriveCluster를 설치하고 블루투스 및 위치 권한(내비·과속 안내용)을 허용합니다.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">2</span>
+            <h3 data-i18n="guide.s2Title">차량 VIN 17자리 입력</h3>
+            <p data-i18n="guide.s2Desc">차량 가까이에 앉아 블루투스를 켠 상태에서 차량 등록 화면에 VIN 17자리를 입력하고 시작을 누릅니다.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">3</span>
+            <h3 data-i18n="guide.s3Title">차량 화면에서 키 등록 승인</h3>
+            <p data-i18n="guide.s3Desc">차량 중앙 화면에 표시되는 가상 키 등록 안내에 따라 센터 콘솔(NFC 리더)에 테슬라 키카드를 탭해 승인합니다.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">4</span>
+            <h3 data-i18n="guide.s4Title">주행 시작 · 화면 맞춤 설정</h3>
+            <p data-i18n="guide.s4Desc">연결이 완료되면 실시간 계기판이 표시됩니다. 설정에서 속도·온도·공기압 단위, 화면 방향과 모드를 취향에 맞게 조정하세요.</p>
+          </div>
+        </div>
+
+        <div class="resource-links">
+          <a href="https://cafe.naver.com/noljatravel/1645806" target="_blank" rel="noopener" class="resource-card">
+            <div>
+              <strong data-i18n="guide.linkPairTitle">DriveCluster 페어링 방법 가이드 (TKC)</strong>
+              <span data-i18n="guide.linkPairDesc">사진과 함께 단계별로 정리된 상세 페어링 안내</span>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://cafe.naver.com/noljatravel/1649281" target="_blank" rel="noopener" class="resource-card">
+            <div>
+              <strong data-i18n="guide.linkTroubleTitle">차량 연결이 안 될 때 확인할 사항 (TKC)</strong>
+              <span data-i18n="guide.linkTroubleDesc">BLE 연결 지연·실패 시 점검 체크리스트와 해결 팁</span>
+            </div>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2 data-i18n="faq.title">자주 묻는 질문</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">별도의 OBD 동글이나 TITA 송신기가 꼭 필요한가요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a1">아니요. 기본 계기판 기능(속도, 기어, 배터리, 주행 가능 거리, 방향지시등, 타이어 공기압 등)은 별도 동글이나 TITA 없이 차량 블루투스(BLE) 직접 연결만으로 사용할 수 있습니다. TITA는 배터리·모터·브레이크 온도 등 추가 센서를 보고 싶은 분들을 위한 선택형 확장 옵션입니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">카카오내비 안내 경로가 테슬라 순정 내비 경로와 다를 수 있나요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a2">네, 다를 수 있습니다. DriveCluster는 차량 순정 내비의 목적지 정보를 전달받아 카카오내비가 별도로 경로를 탐색하는 방식이므로 순정 내비의 경로를 그대로 복제하지 않습니다. 지도·경로 안내에는 위치 권한과 인터넷 연결이 필요합니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">차량 연결이 잘 안 될 때는 무엇을 먼저 확인해야 하나요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a3">① 스마트폰 블루투스 및 앱의 블루투스 권한이 켜져 있는지, ② 다른 휴대폰이나 서드파티 앱이 차량 BLE 연결을 점유하고 있지 않은지, ③ 차량의 ‘잠금’ 메뉴에 DriveCluster 가상 키가 정상 등록되어 있는지 확인해주세요. 문제가 계속되면 앱 설정의 ‘진단정보 보내기’로 로그를 보내주시면 빠르게 확인해드립니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">iOS와 Android 기능이 모두 동일한가요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a4">차량 BLE 직접 연결 계기판 등 핵심 기능은 양 플랫폼 모두 지원합니다. 다만 클래식 원형 계기판, 현재 주행 소비량 그래프, 고속도로 휴게소 충전 현황, Live Activity 등 일부 기능은 iOS에 먼저 적용되었으며 플랫폼별 일정에 따라 순차 반영됩니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q5">문제 제보나 기능 제안은 어디로 보내면 되나요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a5">앱 내 ‘설정 → 진단정보 보내기’ 기능을 이용하시면 진단 로그와 함께 가장 정확하게 확인해드릴 수 있습니다. 일반 문의는 metalkih@me.com으로 사용 기기·OS 버전, 차량 모델·소프트웨어 버전, 발생 상황을 함께 보내주세요.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="brand"><span class="brand-dot" aria-hidden="true"></span><span>DAILY PROMPT</span></a>
+          <p style="margin:10px 0 0; max-width:360px;" data-i18n="footer.about">DriveCluster for Tesla 공식 안내 페이지입니다.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://apps.apple.com/kr/app/drivecluster-for-tesla/id6762794279" target="_blank" rel="noopener">iOS App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.jasonkim.drivecluster" target="_blank" rel="noopener">Android Google Play</a>
+          <a href="/dashcam/">Dashcam Viewer</a>
+          <a href="https://drivecluster.daily-prompt.com/privacy" target="_blank" rel="noopener" data-i18n="footer.privacy">개인정보처리방침</a>
+          <a href="mailto:metalkih@me.com" data-i18n="footer.contact">이메일 문의</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Daily Prompt. All rights reserved.</span>
+        <span data-i18n="footer.disclaimer">DriveCluster for Tesla는 Tesla, Inc.와 제휴하거나 공식 보증을 받은 앱이 아닙니다.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.DP_TRANSLATIONS = {
+      ko: {
+        _title: "DriveCluster for Tesla — 공식 안내 및 사용 가이드 | Daily Prompt",
+        _description: "DriveCluster for Tesla 공식 안내 페이지. 별도 동글 없이 iPhone·iPad·Android를 테슬라 블루투스 보조 계기판으로 사용하는 방법과 주요 기능을 안내합니다.",
+        "nav.home": "홈",
+        "nav.guide": "연결 가이드",
+        "nav.faq": "FAQ",
+        "hero.eyebrow": "Tesla Direct-BLE Instrument Cluster",
+        "hero.title": "<span class=\"hero-gradient\">DriveCluster</span><br>for Tesla",
+        "hero.lead": "별도의 OBD 동글이나 TITA 장비 없이 스마트폰을 테슬라와 블루투스(BLE)로 직접 연결해 보조 계기판으로 사용합니다. 속도·기어·배터리·공기압부터 현재 주행 전비 그래프와 내비게이션 안내까지 한 화면에 담았습니다.",
+        "hero.iosBtn": "iOS App Store",
+        "hero.androidBtn": "Android Google Play",
+        "hero.betaBtn": "iOS TestFlight 베타",
+        "meta.noDongle": "동글 불필요 (BLE 직결)",
+        "meta.platforms": "iPhone · iPad · Android",
+        "meta.tita": "선택형 TITA 확장 지원",
+        "hero.caption": "iOS 클래식 원형 계기판 화면 (차량·주행 정보는 시연용 예시입니다)",
+        "styles.eyebrow": "Cluster Views",
+        "styles.title": "주행 취향에 맞춘 계기판과 전비 그래프",
+        "styles.subtitle": "가로·세로 화면을 모두 지원하며, iOS에서는 속도계를 길게 눌러 디지털·클래식 원형 스타일을 전환하고 ‘현재 주행’ 패널에서 거리별 전력 소비량 그래프를 확인할 수 있습니다.",
+        "styles.tabClassic": "클래식 원형 계기판",
+        "styles.tabDigital": "디지털 계기판",
+        "styles.tabTrip": "현재 주행 전비 그래프",
+        "styles.capClassic": "바늘이 움직이는 클래식 원형 계기판 — 가로 전체 화면 내비게이션에도 동일 스타일이 적용됩니다. (iOS · 시연용 예시)",
+        "styles.capDigital": "시인성 높은 디지털 계기판과 좌·우 정보 패널 구성 (시연용 예시)",
+        "styles.capTrip": "현재 주행의 주행거리, 경과 시간, 평균 전비(Wh/km · km/kWh)와 거리별 전력 소비량 그래프 (iOS)",
+        "features.eyebrow": "Core Capabilities",
+        "features.title": "기본 BLE 기능과 선택형 확장을 명확히 구분합니다",
+        "features.subtitle": "별도 장비 없이 차량 블루투스만으로 핵심 주행 정보를 모두 볼 수 있으며, 필요할 때 TITA 송신기로 센서 항목을 확장할 수 있습니다.",
+        "feat.bleTitle": "기본 BLE 계기판 (동글 불필요)",
+        "feat.bleDesc": "속도, 기어(P/R/N/D), 배터리 잔량·주행 가능 거리, 방향지시등, 타이어 공기압(TPMS), 실내·실외 온도, 오토파일럿 상태를 차량 블루투스 직접 연결만으로 표시합니다.",
+        "feat.tripTitle": "현재 주행·전비 그래프 (iOS)",
+        "feat.tripDesc": "현재 주행의 거리, 경과 시간, 평균 전비와 거리별 전력 소비량 그래프를 제공합니다. 평균 이하(초록)·평균 초과(주황) 구간을 색으로 구분해 소비 흐름을 쉽게 읽을 수 있습니다.",
+        "feat.naviTitle": "내비게이션 & 안전운전 안내",
+        "feat.naviDesc": "한국에서는 차량 순정 내비 목적지를 전달받아 카카오내비가 별도로 경로를 탐색해 안내합니다. 목적지 없이도 전체 화면 안전운전·단속 카메라 안내를 사용할 수 있습니다.",
+        "feat.chargeTitle": "고속도로 휴게소 충전 현황 (iOS · 한국)",
+        "feat.chargeDesc": "고속도로 주행 중 경로상 다음 휴게소의 NACS·DC콤보 충전기 가용 대수와 전체 대수를 확인하고, 휴게소를 펼쳐 사업자별 가용 대수와 충전 출력을 볼 수 있습니다.",
+        "feat.layoutTitle": "가로·세로 화면 · PiP · Live Activity",
+        "feat.layoutDesc": "가로 2패널과 세로 상·하 패널 전환, 주간·야간·자동 화면 모드를 지원합니다. iPhone에서는 잠금 화면·Dynamic Island 실시간 현황(Live Activity)과 PiP를 활용할 수 있습니다.",
+        "feat.titaTitle": "선택형 TITA 송신기 연동",
+        "feat.titaDesc": "기본 계기판과 공기압은 TITA 없이도 동작합니다. TITA 송신기를 함께 연결하면 배터리·모터·브레이크 온도와 후측방 경고음 등 추가 항목을 함께 표시할 수 있습니다.",
+        "charge.eyebrow": "Highway Charging · Korea (iOS)",
+        "charge.title": "고속도로 다음 휴게소 충전기 현황을 주행 중에 바로",
+        "charge.desc": "카카오내비로 고속도로를 안내받을 때 경로상 휴게소의 NACS·DC콤보 가용 대수와 전체 대수를 요약 표시합니다. 휴게소 목록을 펼치면 사업자별 가용 대수와 충전 출력(kW)까지 확인할 수 있습니다.",
+        "charge.note": "충전기 현황은 제공 데이터의 갱신 시점과 통신 상태에 따라 실제 현장과 차이가 있을 수 있으며, 유효 정보를 확인하기 어려운 경우 ‘미확인’으로 표시합니다.",
+        "charge.cap1": "다음 휴게소 NACS·DC콤보 요약",
+        "charge.cap2": "사업자별 가용 대수·출력 상세",
+        "guide.eyebrow": "Quick Setup Guide",
+        "guide.title": "처음 연결하는 방법 (4단계)",
+        "guide.subtitle": "차량과 스마트폰 블루투스를 직접 페어링하는 최초 1회 설정만 마치면 바로 계기판을 사용할 수 있습니다. 차량 근처에서 테슬라 NFC 키카드를 준비해주세요.",
+        "guide.s1Title": "앱 설치 · 권한 허용",
+        "guide.s1Desc": "App Store 또는 Google Play에서 DriveCluster를 설치하고 블루투스 및 위치 권한(내비·과속 안내용)을 허용합니다.",
+        "guide.s2Title": "차량 VIN 17자리 입력",
+        "guide.s2Desc": "차량 가까이에 앉아 블루투스를 켠 상태에서 차량 등록 화면에 VIN 17자리를 입력하고 시작을 누릅니다.",
+        "guide.s3Title": "차량 화면에서 키 등록 승인",
+        "guide.s3Desc": "차량 중앙 화면에 표시되는 가상 키 등록 안내에 따라 센터 콘솔(NFC 리더)에 테슬라 키카드를 탭해 승인합니다.",
+        "guide.s4Title": "주행 시작 · 화면 맞춤 설정",
+        "guide.s4Desc": "연결이 완료되면 실시간 계기판이 표시됩니다. 설정에서 속도·온도·공기압 단위, 화면 방향과 모드를 취향에 맞게 조정하세요.",
+        "guide.linkPairTitle": "DriveCluster 페어링 방법 가이드 (TKC)",
+        "guide.linkPairDesc": "사진과 함께 단계별로 정리된 상세 페어링 안내",
+        "guide.linkTroubleTitle": "차량 연결이 안 될 때 확인할 사항 (TKC)",
+        "guide.linkTroubleDesc": "BLE 연결 지연·실패 시 점검 체크리스트와 해결 팁",
+        "faq.title": "자주 묻는 질문",
+        "faq.q1": "별도의 OBD 동글이나 TITA 송신기가 꼭 필요한가요?",
+        "faq.a1": "아니요. 기본 계기판 기능(속도, 기어, 배터리, 주행 가능 거리, 방향지시등, 타이어 공기압 등)은 별도 동글이나 TITA 없이 차량 블루투스(BLE) 직접 연결만으로 사용할 수 있습니다. TITA는 배터리·모터·브레이크 온도 등 추가 센서를 보고 싶은 분들을 위한 선택형 확장 옵션입니다.",
+        "faq.q2": "카카오내비 안내 경로가 테슬라 순정 내비 경로와 다를 수 있나요?",
+        "faq.a2": "네, 다를 수 있습니다. DriveCluster는 차량 순정 내비의 목적지 정보를 전달받아 카카오내비가 별도로 경로를 탐색하는 방식이므로 순정 내비의 경로를 그대로 복제하지 않습니다. 지도·경로 안내에는 위치 권한과 인터넷 연결이 필요합니다.",
+        "faq.q3": "차량 연결이 잘 안 될 때는 무엇을 먼저 확인해야 하나요?",
+        "faq.a3": "① 스마트폰 블루투스 및 앱의 블루투스 권한이 켜져 있는지, ② 다른 휴대폰이나 서드파티 앱이 차량 BLE 연결을 점유하고 있지 않은지, ③ 차량의 ‘잠금’ 메뉴에 DriveCluster 가상 키가 정상 등록되어 있는지 확인해주세요. 문제가 계속되면 앱 설정의 ‘진단정보 보내기’로 로그를 보내주시면 빠르게 확인해드립니다.",
+        "faq.q4": "iOS와 Android 기능이 모두 동일한가요?",
+        "faq.a4": "차량 BLE 직접 연결 계기판 등 핵심 기능은 양 플랫폼 모두 지원합니다. 다만 클래식 원형 계기판, 현재 주행 소비량 그래프, 고속도로 휴게소 충전 현황, Live Activity 등 일부 기능은 iOS에 먼저 적용되었으며 플랫폼별 일정에 따라 순차 반영됩니다.",
+        "faq.q5": "문제 제보나 기능 제안은 어디로 보내면 되나요?",
+        "faq.a5": "앱 내 ‘설정 → 진단정보 보내기’ 기능을 이용하시면 진단 로그와 함께 가장 정확하게 확인해드릴 수 있습니다. 일반 문의는 metalkih@me.com으로 사용 기기·OS 버전, 차량 모델·소프트웨어 버전, 발생 상황을 함께 보내주세요.",
+        "footer.about": "DriveCluster for Tesla 공식 안내 페이지입니다.",
+        "footer.privacy": "개인정보처리방침",
+        "footer.contact": "이메일 문의",
+        "footer.disclaimer": "DriveCluster for Tesla는 Tesla, Inc.와 제휴하거나 공식 보증을 받은 앱이 아닙니다."
+      },
+      en: {
+        _title: "DriveCluster for Tesla — Official Guide & Overview | Daily Prompt",
+        _description: "Official guide for DriveCluster for Tesla. Turn your iPhone, iPad, or Android phone into a direct-BLE Tesla instrument cluster with no extra dongle required.",
+        "nav.home": "Home",
+        "nav.guide": "Setup Guide",
+        "nav.faq": "FAQ",
+        "hero.eyebrow": "Tesla Direct-BLE Instrument Cluster",
+        "hero.title": "<span class=\"hero-gradient\">DriveCluster</span><br>for Tesla",
+        "hero.lead": "Connect your phone directly to your Tesla over Bluetooth Low Energy—no OBD dongle or extra hardware required. View speed, gear, battery, tire pressure, trip efficiency graphs, and navigation in one clear cockpit view.",
+        "hero.iosBtn": "iOS App Store",
+        "hero.androidBtn": "Android Google Play",
+        "hero.betaBtn": "iOS TestFlight Beta",
+        "meta.noDongle": "No Dongle Required (Direct BLE)",
+        "meta.platforms": "iPhone · iPad · Android",
+        "meta.tita": "Optional TITA Expansion",
+        "hero.caption": "iOS Classic Circular Gauge view (vehicle and trip figures shown are demo examples)",
+        "styles.eyebrow": "Cluster Views",
+        "styles.title": "Gauge Styles & Live Trip Energy Graph",
+        "styles.subtitle": "Supports both landscape and portrait layouts. On iOS, long-press the speedometer to switch between Digital and Classic Circular gauges, and track distance-based power consumption in the Current Trip panel.",
+        "styles.tabClassic": "Classic Circular",
+        "styles.tabDigital": "Digital Cluster",
+        "styles.tabTrip": "Current Trip Graph",
+        "styles.capClassic": "Classic circular gauge with sweeping needle — also carries over to landscape full-screen navigation. (iOS · Demo data)",
+        "styles.capDigital": "High-contrast digital speedometer with customizable side panels (Demo data)",
+        "styles.capTrip": "Distance, elapsed time, average efficiency (Wh/km · km/kWh), and distance-based consumption chart (iOS)",
+        "features.eyebrow": "Core Capabilities",
+        "features.title": "Built-In BLE Essentials & Optional Hardware Expansion",
+        "features.subtitle": "Everything needed for everyday driving works over direct vehicle Bluetooth alone; add a TITA transmitter only if you want deeper sensor data.",
+        "feat.bleTitle": "Direct BLE Cluster (No Dongle)",
+        "feat.bleDesc": "Displays speed, gear (P/R/N/D), battery percentage & range, turn signals, tire pressure (TPMS), cabin/ambient temperatures, and Autopilot status over direct Tesla BLE.",
+        "feat.tripTitle": "Current Trip & Energy Graph (iOS)",
+        "feat.tripDesc": "Shows trip distance, elapsed time, average efficiency, and a distance-based power consumption chart color-coded below (green) and above (orange) your trip average.",
+        "feat.naviTitle": "Navigation & Safety Alerts",
+        "feat.naviDesc": "In Korea, receives your Tesla navigation destination and routes independently via KakaoNavi, plus full-screen safety/camera guidance even without a destination set.",
+        "feat.chargeTitle": "Highway Charger Status (iOS · Korea)",
+        "feat.chargeDesc": "During highway guidance in Korea, displays upcoming rest-area NACS and DC Combo charger availability and expands to show per-operator counts and power output.",
+        "feat.layoutTitle": "Portrait & Landscape · PiP · Live Activity",
+        "feat.layoutDesc": "Adaptive landscape 2-panel and portrait layouts with light/dark/auto themes. iPhone also supports Lock Screen / Dynamic Island Live Activity and Picture-in-Picture.",
+        "feat.titaTitle": "Optional TITA Transmitter Support",
+        "feat.titaDesc": "Core gauges and tire pressure work without TITA. Pair an optional TITA transmitter to unlock battery, motor, and brake temperatures plus blind-spot audio alerts.",
+        "charge.eyebrow": "Highway Charging · Korea (iOS)",
+        "charge.title": "Upcoming Highway Charger Availability at a Glance",
+        "charge.desc": "While navigating highways in Korea with KakaoNavi, see available vs. total NACS and DC Combo stalls at upcoming rest areas, or expand any stop to check operator output (kW).",
+        "charge.note": "Charger availability depends on upstream provider updates and network conditions; stops without valid live telemetry are shown as unverified.",
+        "charge.cap1": "Next rest-area NACS / DC Combo summary",
+        "charge.cap2": "Per-operator availability & power output",
+        "guide.eyebrow": "Quick Setup Guide",
+        "guide.title": "Pair Your Tesla in 4 Steps",
+        "guide.subtitle": "Complete this one-time Bluetooth virtual key setup near your vehicle with your Tesla NFC key card ready.",
+        "guide.s1Title": "Install & Allow Permissions",
+        "guide.s1Desc": "Download DriveCluster from the App Store or Google Play and allow Bluetooth plus Location permissions (for navigation and alerts).",
+        "guide.s2Title": "Enter Your 17-Digit VIN",
+        "guide.s2Desc": "Sit near your Tesla with Bluetooth enabled, enter your vehicle's 17-character VIN in the setup screen, and tap Start.",
+        "guide.s3Title": "Approve Key on Vehicle Screen",
+        "guide.s3Desc": "Follow the prompt on your Tesla touchscreen and tap your NFC key card on the center console reader to authorize the virtual key.",
+        "guide.s4Title": "Drive & Customize",
+        "guide.s4Desc": "Your live cluster starts immediately once connected. Customize speed, temperature, and TPMS units plus layout mode in Settings.",
+        "guide.linkPairTitle": "Step-by-Step Pairing Guide (TKC · Korean)",
+        "guide.linkPairDesc": "Illustrated walkthrough of Bluetooth virtual key registration",
+        "guide.linkTroubleTitle": "Connection Troubleshooting Guide (TKC · Korean)",
+        "guide.linkTroubleDesc": "Checklist for BLE connection delays or pairing issues",
+        "faq.title": "Frequently Asked Questions",
+        "faq.q1": "Do I need an OBD dongle or TITA transmitter to use DriveCluster?",
+        "faq.a1": "No. Core cluster features—including speed, gear, battery, range, turn signals, and tire pressure (TPMS)—work directly over Tesla BLE with no extra hardware. TITA is completely optional for additional sensor data such as battery, motor, and brake temperatures.",
+        "faq.q2": "Can the KakaoNavi route differ from Tesla's built-in navigation?",
+        "faq.a2": "Yes. DriveCluster passes the vehicle's destination to KakaoNavi, which calculates its own route independently rather than mirroring Tesla's exact path. Location permission and internet access are required for map guidance.",
+        "faq.q3": "What should I check if my vehicle won't connect?",
+        "faq.a3": "Check that (1) Bluetooth and app Bluetooth permissions are enabled, (2) no other phone or third-party app is actively holding the Tesla BLE slot, and (3) the DriveCluster virtual key appears under Locks on your Tesla screen. If issues persist, use Settings → Send Diagnostics in the app.",
+        "faq.q4": "Are all features identical on iOS and Android?",
+        "faq.a4": "Core direct-BLE instrument cluster features are available on both platforms. Newer additions such as the classic circular gauge, current-trip energy graph, highway charger view, and Live Activity launched first on iOS and roll out across platforms over time.",
+        "faq.q5": "How can I report a bug or suggest a feature?",
+        "faq.a5": "Use Settings → Send Diagnostics inside the app so we can review logs accurately, or email metalkih@me.com with your phone model, OS version, Tesla model/firmware, and steps to reproduce.",
+        "footer.about": "Official product overview and setup guide for DriveCluster for Tesla.",
+        "footer.privacy": "Privacy Policy",
+        "footer.contact": "Contact",
+        "footer.disclaimer": "DriveCluster for Tesla is an independent app and is not affiliated with or endorsed by Tesla, Inc."
+      }
+    };
+  </script>
+  <script src="/assets/site.js"></script>
+</body>
+</html>

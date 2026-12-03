@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashcam Viewer: for Tesla 공식 안내 페이지. 테슬라 블랙박스 USB 멀티캠 동기 재생, 암호화 영상 해제, 상단 전용 바 HUD 내보내기, 외부 음성 동기화 기능을 안내합니다.">
+  <title>Dashcam Viewer: for Tesla — 공식 안내 및 사용 가이드 | Daily Prompt</title>
+  <link rel="canonical" href="https://daily-prompt.com/dashcam/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>DAILY PROMPT</span>
+      </a>
+      <nav class="nav-links" data-nav-menu aria-label="Primary">
+        <a href="/" class="nav-link" data-i18n="nav.home">홈</a>
+        <a href="/drivecluster/" class="nav-link">DriveCluster</a>
+        <a href="/dashcam/" class="nav-link" aria-current="page">Dashcam Viewer</a>
+        <a href="#hud" class="nav-link" data-i18n="nav.hud">상단 바 HUD</a>
+        <a href="#guide" class="nav-link" data-i18n="nav.guide">사용 방법</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang-btn="ko" aria-pressed="true">KO</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="mobile-menu-btn" data-nav-toggle aria-expanded="false" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-split">
+        <div>
+          <div class="hero-app-head">
+            <img src="/images/dashcam/icon.png" alt="Dashcam Viewer for Tesla icon" class="app-icon">
+            <div>
+              <span class="eyebrow eyebrow-emerald" data-i18n="hero.eyebrow">TeslaCam USB Viewer &amp; Video Exporter</span>
+            </div>
+          </div>
+          <h1 data-i18n-html="hero.title"><span class="hero-gradient">Dashcam Viewer:</span><br>for Tesla</h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            PC 없이 테슬라 블랙박스 USB를 스마트폰에 바로 연결해 최대 6채널 영상을 확인하고, 암호화된 영상 해제부터 시야를 가리지 않는 상단 바 HUD 영상 내보내기·외부 녹음 음성 동기화까지 한 번에 해결합니다.
+          </p>
+          <div class="btn-group">
+            <a href="https://apps.apple.com/kr/app/dashcam-viewer-for-tesla/id6758488182" target="_blank" rel="noopener" class="btn btn-primary">iOS App Store</a>
+            <a href="https://play.google.com/store/apps/details?id=com.jasonkim.tesladashcamviewer" target="_blank" rel="noopener" class="btn btn-secondary">Android Google Play</a>
+          </div>
+          <div class="hero-meta">
+            <span class="pill pill-emerald" data-i18n="meta.decrypt">암호화 영상 해제 (iOS · Android)</span>
+            <span class="pill pill-blue" data-i18n="meta.multicam">최대 6채널 동기 재생</span>
+            <span class="pill" data-i18n="meta.audio">외부 녹음 음성 동기화</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="device-frame">
+            <img src="/images/dashcam/hud-after.jpg" alt="Dashcam Viewer for Tesla 4-channel top-bar HUD export">
+          </div>
+          <p class="frame-caption" data-i18n="hero.caption">4채널 내보내기 상단 전용 바 HUD 예시 화면 (Android 1.10.0 출시 · iOS 순차 반영)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Before / After HUD Showcase -->
+    <section id="hud" class="section section-border">
+      <div class="container" data-switcher>
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="hud.eyebrow">Export HUD Redesign · v1.10.0</span>
+          <h2 data-i18n="hud.title">영상을 가리지 않는 전용 상단 바 HUD 내보내기</h2>
+          <p data-i18n="hud.subtitle">기존에 영상 상단에 겹쳐지던 주행 정보(HUD)를 영상 바깥 전용 상단 바로 분리했습니다. 4채널 멀티캠을 내보낼 때도 모든 카메라 화면을 가리지 않고 속도·기어·주행 보조 상태·페달 입력을 한눈에 확인할 수 있습니다.</p>
+        </div>
+
+        <div class="switcher-bar" role="tablist" aria-label="Export HUD Before After">
+          <button type="button" class="switcher-btn is-active" data-switch-target="after" role="tab" aria-selected="true" data-i18n="hud.tabAfter">변경 후 (1.10.0 상단 전용 바)</button>
+          <button type="button" class="switcher-btn" data-switch-target="before" role="tab" aria-selected="false" data-i18n="hud.tabBefore">변경 전 (영상 위 겹침 HUD)</button>
+        </div>
+
+        <div class="switcher-panel" data-switch-panel="after">
+          <div class="device-frame" style="max-width:900px;">
+            <img src="/images/dashcam/hud-after.jpg" alt="New dedicated top-bar HUD on 4-channel export">
+          </div>
+          <p class="frame-caption" style="text-align:left;" data-i18n="hud.capAfter">변경 후: 영상 위 전용 상단 바에 좌·중·우 캡슐과 주행 보조 상태 이름(‘어시스티드 드라이빙 · 오토파일럿 · TACC’)을 표시합니다. (시연용 예시)</p>
+        </div>
+
+        <div class="switcher-panel" data-switch-panel="before" hidden>
+          <div class="device-frame" style="max-width:900px;">
+            <img src="/images/dashcam/hud-before.jpg" alt="Legacy floating pill HUD overlapping front camera">
+          </div>
+          <p class="frame-caption" style="text-align:left;" data-i18n="hud.capBefore">변경 전: 기존 HUD가 전면 카메라 상단에 겹쳐 표시되던 방식입니다. (시연용 예시)</p>
+        </div>
+
+        <div class="grid-3" style="margin-top:28px;">
+          <div class="card">
+            <h3 data-i18n="hud.c1Title">좌측 캡슐 — 기어 · 조향각</h3>
+            <p data-i18n="hud.c1Desc">P/R/N/D 기어 상태와 실제 조향각에 맞춰 회전하는 스티어링 휠 아이콘을 표시합니다. 주행 보조 활성화 시 파란색으로 강조됩니다.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="hud.c2Title">중앙 캡슐 — 속도 · 방향지시등 · 주행 보조</h3>
+            <p data-i18n="hud.c2Desc">실시간 주행 속도와 좌·우 방향지시등, 그리고 주행 보조 활성화 구간에서는 현재 상태 이름(어시스티드 드라이빙 · 오토파일럿 · TACC)을 함께 표시합니다.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="hud.c3Title">우측 캡슐 — 브레이크 · 가속 페달</h3>
+            <p data-i18n="hud.c3Desc">브레이크 작동 여부(BRK)와 가속 페달 입력량을 게이지로 시각화해 사고·상황 복기에 필요한 운전 조작 기록을 명확히 남깁니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="features.eyebrow">Key Features</span>
+          <h2 data-i18n="features.title">현장에서 바로 확인하고 제출용 영상까지 완성</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="app-card-media" style="margin-bottom:10px;">
+              <img src="/images/dashcam/multicam-player.jpg" alt="Multi-camera synchronized playback">
+            </div>
+            <h3 data-i18n="feat.multiTitle">최대 6채널 멀티캠 동기 재생 &amp; 주행 지도</h3>
+            <p data-i18n="feat.multiDesc">전면·후면·좌/우 리피터·B필러(지원 차량) 영상을 한 타임라인에서 동기 재생하고, 이벤트 시점 점프와 배속 재생(0.5x~8x), 주행 위치 지도를 바로 확인할 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <div class="app-card-media" style="margin-bottom:10px; max-height:360px; display:flex; justify-content:center; background:#090d14;">
+              <img src="/images/dashcam/decrypt-completed.jpg" alt="Encrypted TeslaCam decryption completed screen" style="width:auto; max-height:360px;">
+            </div>
+            <h3 data-i18n="feat.decTitle">암호화된 TeslaCam 영상 해제 (iOS · Android)</h3>
+            <p data-i18n="feat.decDesc">차량에서 블랙박스 암호화 기능이 켜져 있어도 별도 PC 없이 앱에서 직접 암호를 해제하고 재생·편집·내보내기를 이어갈 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-top:22px;">
+          <div class="card">
+            <h3 data-i18n="feat.audioTitle">외부 녹음 음성 동기 재생·내보내기</h3>
+            <p data-i18n="feat.audioDesc">테파일럿 등 외부에서 녹음한 음성을 촬영 시각에 맞춰 대시캠 영상과 동기 재생하고, 영상 내보내기 시 오디오 포함 여부를 선택해 함께 저장할 수 있습니다.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="feat.clipTitle">구간 편집 · 스크린샷 · 타임스탬프</h3>
+            <p data-i18n="feat.clipDesc">필요한 구간만 정확히 잘라 1채널·2채널·4채널·6채널 조합으로 사진 보관함에 저장합니다. 촬영 시각과 카메라 라벨도 깔끔하게 포함됩니다.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="feat.badgeTitle">클립 상태 배지 · 이벤트 빠른 탐색</h3>
+            <p data-i18n="feat.badgeDesc">Recent·Saved·Sentry 폴더를 빠르게 불러오며, 각 클립의 암호화 여부와 오디오 연결 상태를 목록에서 바로 파악할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start Guide -->
+    <section id="guide" class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="guide.eyebrow">How to Use</span>
+          <h2 data-i18n="guide.title">4단계로 끝내는 블랙박스 확인·내보내기</h2>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <span class="step-num">1</span>
+            <h3 data-i18n="guide.s1Title">USB 드라이브 연결</h3>
+            <p data-i18n="guide.s1Desc">차량 글로브박스의 TeslaCam USB를 스마트폰(USB-C 또는 OTG 어댑터)에 연결합니다.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">2</span>
+            <h3 data-i18n="guide.s2Title">TeslaCam 폴더 선택</h3>
+            <p data-i18n="guide.s2Desc">앱에서 USB 드라이브 또는 TeslaCam 폴더를 선택하면 Recent·Saved·Sentry 클립을 자동으로 분류합니다.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">3</span>
+            <h3 data-i18n="guide.s3Title">멀티캠 확인 · 구간 지정</h3>
+            <p data-i18n="guide.s3Desc">원하는 장면을 멀티캠으로 확인하고, 필요 시 암호화 해제나 외부 음성 연결 후 저장할 시작·종료 구간을 지정합니다.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">4</span>
+            <h3 data-i18n="guide.s4Title">HUD·오디오 설정 후 저장</h3>
+            <p data-i18n="guide.s4Desc">카메라 조합, 상단 바 HUD, 타임스탬프, 오디오 포함 여부를 선택해 사진 보관함으로 바로 내보냅니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2 data-i18n="faq.title">자주 묻는 질문</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">암호화된 블랙박스 영상도 바로 볼 수 있나요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a1">네. iOS와 Android 모두 앱 내에서 암호화 해제를 지원합니다. 다만 암호화 해제에는 로그인 과정과 해제 시간이 소요되므로, 평소 영상을 더 빠르게 확인하고 싶다면 차량 설정에서 블랙박스 영상 암호화를 꺼두는 것을 권장합니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">영상이 외부 서버로 업로드되나요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a2">아니요. 블랙박스 영상 재생, 멀티캠 합성, HUD 렌더링 및 내보내기는 모두 사용자의 스마트폰 기기 내에서 로컬로 처리됩니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">상단 전용 바 HUD는 어떤 버전부터 사용할 수 있나요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a3">Android는 1.10.0 정식 버전부터 Google Play에서 바로 사용할 수 있으며, iOS 1.10.0 버전도 순차적으로 제공됩니다.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q4">오류 제보나 기능 요청은 어떻게 보내나요?</summary>
+            <div class="faq-body">
+              <p data-i18n="faq.a4">휴대폰 기종·OS 버전, 차량 모델·소프트웨어 버전, 발생 상황을 적어 metalkih@me.com으로 보내주시면 빠르게 확인해드리겠습니다.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="/" class="brand"><span class="brand-dot" aria-hidden="true"></span><span>DAILY PROMPT</span></a>
+          <p style="margin:10px 0 0; max-width:360px;" data-i18n="footer.about">Dashcam Viewer: for Tesla 공식 안내 페이지입니다.</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://apps.apple.com/kr/app/dashcam-viewer-for-tesla/id6758488182" target="_blank" rel="noopener">iOS App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.jasonkim.tesladashcamviewer" target="_blank" rel="noopener">Android Google Play</a>
+          <a href="/drivecluster/">DriveCluster</a>
+          <a href="/privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+          <a href="mailto:metalkih@me.com" data-i18n="footer.contact">이메일 문의</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Daily Prompt. All rights reserved.</span>
+        <span data-i18n="footer.disclaimer">Dashcam Viewer: for Tesla는 Tesla, Inc.와 제휴하거나 공식 보증을 받은 앱이 아닙니다.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.DP_TRANSLATIONS = {
+      ko: {
+        _title: "Dashcam Viewer: for Tesla — 공식 안내 및 사용 가이드 | Daily Prompt",
+        _description: "Dashcam Viewer: for Tesla 공식 안내 페이지. 테슬라 블랙박스 USB 멀티캠 동기 재생, 암호화 영상 해제, 상단 전용 바 HUD 내보내기, 외부 음성 동기화 기능을 안내합니다.",
+        "nav.home": "홈",
+        "nav.hud": "상단 바 HUD",
+        "nav.guide": "사용 방법",
+        "hero.eyebrow": "TeslaCam USB Viewer & Video Exporter",
+        "hero.title": "<span class=\"hero-gradient\">Dashcam Viewer:</span><br>for Tesla",
+        "hero.lead": "PC 없이 테슬라 블랙박스 USB를 스마트폰에 바로 연결해 최대 6채널 영상을 확인하고, 암호화된 영상 해제부터 시야를 가리지 않는 상단 바 HUD 영상 내보내기·외부 녹음 음성 동기화까지 한 번에 해결합니다.",
+        "meta.decrypt": "암호화 영상 해제 (iOS · Android)",
+        "meta.multicam": "최대 6채널 동기 재생",
+        "meta.audio": "외부 녹음 음성 동기화",
+        "hero.caption": "4채널 내보내기 상단 전용 바 HUD 예시 화면 (Android 1.10.0 출시 · iOS 순차 반영)",
+        "hud.eyebrow": "Export HUD Redesign · v1.10.0",
+        "hud.title": "영상을 가리지 않는 전용 상단 바 HUD 내보내기",
+        "hud.subtitle": "기존에 영상 상단에 겹쳐지던 주행 정보(HUD)를 영상 바깥 전용 상단 바로 분리했습니다. 4채널 멀티캠을 내보낼 때도 모든 카메라 화면을 가리지 않고 속도·기어·주행 보조 상태·페달 입력을 한눈에 확인할 수 있습니다.",
+        "hud.tabAfter": "변경 후 (1.10.0 상단 전용 바)",
+        "hud.tabBefore": "변경 전 (영상 위 겹침 HUD)",
+        "hud.capAfter": "변경 후: 영상 위 전용 상단 바에 좌·중·우 캡슐과 주행 보조 상태 이름(‘어시스티드 드라이빙 · 오토파일럿 · TACC’)을 표시합니다. (시연용 예시)",
+        "hud.capBefore": "변경 전: 기존 HUD가 전면 카메라 상단에 겹쳐 표시되던 방식입니다. (시연용 예시)",
+        "hud.c1Title": "좌측 캡슐 — 기어 · 조향각",
+        "hud.c1Desc": "P/R/N/D 기어 상태와 실제 조향각에 맞춰 회전하는 스티어링 휠 아이콘을 표시합니다. 주행 보조 활성화 시 파란색으로 강조됩니다.",
+        "hud.c2Title": "중앙 캡슐 — 속도 · 방향지시등 · 주행 보조",
+        "hud.c2Desc": "실시간 주행 속도와 좌·우 방향지시등, 그리고 주행 보조 활성화 구간에서는 현재 상태 이름(어시스티드 드라이빙 · 오토파일럿 · TACC)을 함께 표시합니다.",
+        "hud.c3Title": "우측 캡슐 — 브레이크 · 가속 페달",
+        "hud.c3Desc": "브레이크 작동 여부(BRK)와 가속 페달 입력량을 게이지로 시각화해 사고·상황 복기에 필요한 운전 조작 기록을 명확히 남깁니다.",
+        "features.eyebrow": "Key Features",
+        "features.title": "현장에서 바로 확인하고 제출용 영상까지 완성",
+        "feat.multiTitle": "최대 6채널 멀티캠 동기 재생 & 주행 지도",
+        "feat.multiDesc": "전면·후면·좌/우 리피터·B필러(지원 차량) 영상을 한 타임라인에서 동기 재생하고, 이벤트 시점 점프와 배속 재생(0.5x~8x), 주행 위치 지도를 바로 확인할 수 있습니다.",
+        "feat.decTitle": "암호화된 TeslaCam 영상 해제 (iOS · Android)",
+        "feat.decDesc": "차량에서 블랙박스 암호화 기능이 켜져 있어도 별도 PC 없이 앱에서 직접 암호를 해제하고 재생·편집·내보내기를 이어갈 수 있습니다.",
+        "feat.audioTitle": "외부 녹음 음성 동기 재생·내보내기",
+        "feat.audioDesc": "테파일럿 등 외부에서 녹음한 음성을 촬영 시각에 맞춰 대시캠 영상과 동기 재생하고, 영상 내보내기 시 오디오 포함 여부를 선택해 함께 저장할 수 있습니다.",
+        "feat.clipTitle": "구간 편집 · 스크린샷 · 타임스탬프",
+        "feat.clipDesc": "필요한 구간만 정확히 잘라 1채널·2채널·4채널·6채널 조합으로 사진 보관함에 저장합니다. 촬영 시각과 카메라 라벨도 깔끔하게 포함됩니다.",
+        "feat.badgeTitle": "클립 상태 배지 · 이벤트 빠른 탐색",
+        "feat.badgeDesc": "Recent·Saved·Sentry 폴더를 빠르게 불러오며, 각 클립의 암호화 여부와 오디오 연결 상태를 목록에서 바로 파악할 수 있습니다.",
+        "guide.eyebrow": "How to Use",
+        "guide.title": "4단계로 끝내는 블랙박스 확인·내보내기",
+        "guide.s1Title": "USB 드라이브 연결",
+        "guide.s1Desc": "차량 글로브박스의 TeslaCam USB를 스마트폰(USB-C 또는 OTG 어댑터)에 연결합니다.",
+        "guide.s2Title": "TeslaCam 폴더 선택",
+        "guide.s2Desc": "앱에서 USB 드라이브 또는 TeslaCam 폴더를 선택하면 Recent·Saved·Sentry 클립을 자동으로 분류합니다.",
+        "guide.s3Title": "멀티캠 확인 · 구간 지정",
+        "guide.s3Desc": "원하는 장면을 멀티캠으로 확인하고, 필요 시 암호화 해제나 외부 음성 연결 후 저장할 시작·종료 구간을 지정합니다.",
+        "guide.s4Title": "HUD·오디오 설정 후 저장",
+        "guide.s4Desc": "카메라 조합, 상단 바 HUD, 타임스탬프, 오디오 포함 여부를 선택해 사진 보관함으로 바로 내보냅니다.",
+        "faq.title": "자주 묻는 질문",
+        "faq.q1": "암호화된 블랙박스 영상도 바로 볼 수 있나요?",
+        "faq.a1": "네. iOS와 Android 모두 앱 내에서 암호화 해제를 지원합니다. 다만 암호화 해제에는 로그인 과정과 해제 시간이 소요되므로, 평소 영상을 더 빠르게 확인하고 싶다면 차량 설정에서 블랙박스 영상 암호화를 꺼두는 것을 권장합니다.",
+        "faq.q2": "영상이 외부 서버로 업로드되나요?",
+        "faq.a2": "아니요. 블랙박스 영상 재생, 멀티캠 합성, HUD 렌더링 및 내보내기는 모두 사용자의 스마트폰 기기 내에서 로컬로 처리됩니다.",
+        "faq.q3": "상단 전용 바 HUD는 어떤 버전부터 사용할 수 있나요?",
+        "faq.a3": "Android는 1.10.0 정식 버전부터 Google Play에서 바로 사용할 수 있으며, iOS 1.10.0 버전도 순차적으로 제공됩니다.",
+        "faq.q4": "오류 제보나 기능 요청은 어떻게 보내나요?",
+        "faq.a4": "휴대폰 기종·OS 버전, 차량 모델·소프트웨어 버전, 발생 상황을 적어 metalkih@me.com으로 보내주시면 빠르게 확인해드리겠습니다.",
+        "footer.about": "Dashcam Viewer: for Tesla 공식 안내 페이지입니다.",
+        "footer.privacy": "개인정보처리방침",
+        "footer.contact": "이메일 문의",
+        "footer.disclaimer": "Dashcam Viewer: for Tesla는 Tesla, Inc.와 제휴하거나 공식 보증을 받은 앱이 아닙니다."
+      },
+      en: {
+        _title: "Dashcam Viewer: for Tesla — Official Guide & Overview | Daily Prompt",
+        _description: "Official guide for Dashcam Viewer: for Tesla. Watch up to 6 synchronized TeslaCam USB cameras, decrypt encrypted clips, sync external audio, and export videos with a clean top-bar HUD.",
+        "nav.home": "Home",
+        "nav.hud": "Top-Bar HUD",
+        "nav.guide": "How to Use",
+        "hero.eyebrow": "TeslaCam USB Viewer & Video Exporter",
+        "hero.title": "<span class=\"hero-gradient\">Dashcam Viewer:</span><br>for Tesla",
+        "hero.lead": "Plug your TeslaCam USB drive straight into your phone—no PC required. Watch up to 6 synchronized cameras, decrypt encrypted recordings, sync external audio, and export clips with an unobstructed top-bar telemetry HUD.",
+        "meta.decrypt": "Encrypted Clip Decryption (iOS & Android)",
+        "meta.multicam": "Up to 6-Channel Sync Playback",
+        "meta.audio": "External Audio Sync & Export",
+        "hero.caption": "4-channel export with dedicated top-bar HUD (Demo example · Live on Android 1.10.0, rolling out to iOS)",
+        "hud.eyebrow": "Export HUD Redesign · v1.10.0",
+        "hud.title": "Dedicated Top-Bar HUD That Never Blocks Your Footage",
+        "hud.subtitle": "Instead of overlapping the top of your front camera, v1.10.0 places telemetry inside a dedicated modular-capsule top bar above the video grid—keeping every angle completely unobstructed.",
+        "hud.tabAfter": "After (v1.10.0 Top-Bar HUD)",
+        "hud.tabBefore": "Before (Overlapping Pill HUD)",
+        "hud.capAfter": "After: Dedicated top bar with Left, Center, and Right capsules plus active driver-assistance label (Demo example)",
+        "hud.capBefore": "Before: Legacy floating pill HUD overlapping the top of the front camera tile (Demo example)",
+        "hud.c1Title": "Left Capsule — Gear & Steering Angle",
+        "hud.c1Desc": "Shows P/R/N/D gear state and a live rotating steering wheel icon highlighted in blue whenever driver assistance is active.",
+        "hud.c2Title": "Center Capsule — Speed, Blinkers & Driver Assist",
+        "hud.c2Desc": "Displays speed, left/right turn signals, and the active driver-assistance mode name (FSD / Assisted Driving, Autopilot, or TACC).",
+        "hud.c3Title": "Right Capsule — Brake & Accelerator",
+        "hud.c3Desc": "Visualizes brake engagement (BRK) and accelerator pedal input level so driving inputs remain crystal clear in exported evidence clips.",
+        "features.eyebrow": "Key Features",
+        "features.title": "Review on the Spot, Export Ready-to-Share Clips",
+        "feat.multiTitle": "Up to 6-Channel Sync Playback & Route Map",
+        "feat.multiDesc": "Play front, rear, side repeater, and B-pillar cameras (on supported vehicles) on one synced timeline with event jumps, 0.5x–8x playback speed, and an interactive route map.",
+        "feat.decTitle": "Built-In Encrypted TeslaCam Decryption",
+        "feat.decDesc": "Even when Tesla dashcam encryption is enabled on your vehicle, unlock and review encrypted footage directly on iOS or Android without a computer.",
+        "feat.audioTitle": "External Audio Sync & Export",
+        "feat.audioDesc": "Store and sync external recorded audio by capture timestamp alongside your dashcam clips, and choose whether to include audio when exporting.",
+        "feat.clipTitle": "Trim, Capture & Timestamp Export",
+        "feat.clipDesc": "Trim exact moments and export 1-, 2-, 4-, or 6-camera layouts straight to your photo library with timestamps and camera labels.",
+        "feat.badgeTitle": "Clip Status Badges & Fast Browsing",
+        "feat.badgeDesc": "Quickly browse Recent, Saved, and Sentry folders with clear badges showing encryption and linked audio status per clip.",
+        "guide.eyebrow": "How to Use",
+        "guide.title": "Review & Export in 4 Steps",
+        "guide.s1Title": "Connect USB Drive",
+        "guide.s1Desc": "Plug your glovebox TeslaCam USB drive into your phone via USB-C or an OTG adapter.",
+        "guide.s2Title": "Select TeslaCam Folder",
+        "guide.s2Desc": "Choose the USB drive or TeslaCam folder in the app to organize Recent, Saved, and Sentry clips automatically.",
+        "guide.s3Title": "Review & Trim Clip",
+        "guide.s3Desc": "Watch synchronized camera views, decrypt or link audio if needed, and pick the exact start and end range to save.",
+        "guide.s4Title": "Configure HUD & Export",
+        "guide.s4Desc": "Select camera layout, top-bar HUD, timestamp, and audio options, then save directly to your photo library.",
+        "faq.title": "Frequently Asked Questions",
+        "faq.q1": "Can I view encrypted TeslaCam clips directly in the app?",
+        "faq.a1": "Yes. Both iOS and Android support built-in decryption. Because decryption requires signing in and takes extra time, disabling dashcam encryption in your vehicle settings is recommended if you want instant playback.",
+        "faq.q2": "Are my dashcam videos uploaded to external servers?",
+        "faq.a2": "No. Video playback, multi-camera compositing, HUD rendering, and clip exports all run locally on your device.",
+        "faq.q3": "Which versions include the dedicated top-bar HUD?",
+        "faq.a3": "The redesigned top-bar HUD is live on Google Play in Android v1.10.0 and rolling out to iOS in v1.10.0.",
+        "faq.q4": "How can I report an issue or request a feature?",
+        "faq.a4": "Email metalkih@me.com with your phone model, OS version, Tesla model/firmware, and issue details.",
+        "footer.about": "Official product overview and user guide for Dashcam Viewer: for Tesla.",
+        "footer.privacy": "Privacy Policy",
+        "footer.contact": "Contact",
+        "footer.disclaimer": "Dashcam Viewer: for Tesla is an independent app and is not affiliated with or endorsed by Tesla, Inc."
+      }
+    };
+  </script>
+  <script src="/assets/site.js"></script>
+</body>
+</html>
