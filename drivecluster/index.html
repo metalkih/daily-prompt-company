@@ -86,6 +86,7 @@
         <div class="switcher-bar" role="tablist" aria-label="Dashboard style preview">
           <button type="button" class="switcher-btn is-active" data-switch-target="classic" role="tab" aria-selected="true" data-i18n="styles.tabClassic">클래식 원형 계기판</button>
           <button type="button" class="switcher-btn" data-switch-target="digital" role="tab" aria-selected="false" data-i18n="styles.tabDigital">디지털 계기판</button>
+          <button type="button" class="switcher-btn" data-switch-target="kakaonavi" role="tab" aria-selected="false" data-i18n="styles.tabKakao">카카오내비 전체 화면 (한국 전용)</button>
           <button type="button" class="switcher-btn" data-switch-target="trip" role="tab" aria-selected="false" data-i18n="styles.tabTrip">현재 주행 전비 그래프</button>
         </div>
 
@@ -101,6 +102,13 @@
             <img src="/images/drivecluster/digital-dashboard.jpg" alt="Digital speedometer view">
           </div>
           <p class="frame-caption" data-i18n="styles.capDigital">시인성 높은 디지털 계기판과 좌·우 정보 패널 구성 (시연용 예시)</p>
+        </div>
+
+        <div class="switcher-panel" data-switch-panel="kakaonavi" hidden>
+          <div class="device-frame">
+            <img src="/images/drivecluster/kakao-full-navi.jpg" alt="KakaoNavi full-screen navigation guidance with speedometer and speed camera alert">
+          </div>
+          <p class="frame-caption" data-i18n="styles.capKakao">카카오내비 전체 화면 길안내 — 계기판·단속 카메라·회전 안내·도착 예정 시각·예상 배터리를 한 화면에 통합 (한국 전용 · 시연용 예시)</p>
         </div>
 
         <div class="switcher-panel" data-switch-panel="trip" hidden>
@@ -164,6 +172,34 @@
             <h3 data-i18n="feat.titaTitle">선택형 TITA 송신기 연동</h3>
             <p data-i18n="feat.titaDesc">기본 계기판과 공기압은 TITA 없이도 동작합니다. TITA 송신기를 함께 연결하면 배터리·모터·브레이크 온도와 후측방 경고음 등 추가 항목을 함께 표시할 수 있습니다.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Screen KakaoNavi Section (Korea Only) -->
+    <section id="kakaonavi" class="section section-border">
+      <div class="container hero-split">
+        <div>
+          <span class="eyebrow" data-i18n="kakao.eyebrow">Korea Exclusive · 카카오내비 연동</span>
+          <h2 style="margin:14px 0 14px; font-family:var(--font-display); font-size:clamp(1.55rem, 2.8vw, 2.2rem); line-height:1.25;" data-i18n="kakao.title">카카오내비 전체 화면 길안내 &amp; 단속 알림</h2>
+          <p style="color:var(--text-secondary); margin:0 0 18px;" data-i18n="kakao.desc">
+            한국 주행 환경에 맞춰 카카오내비 전체 화면 길안내를 지원합니다. 차량 순정 내비에 목적지를 입력하면 DriveCluster가 목적지를 받아 카카오내비로 경로를 안내하며, 계기판·구간/고정식 단속 카메라·회전 안내·도착 정보와 예상 배터리를 한 화면에 보여줍니다.
+          </p>
+          <ul class="check-list">
+            <li data-i18n="kakao.f1">순정 내비 목적지 연동 — 목적지를 전달받아 카카오내비가 별도로 경로 탐색</li>
+            <li data-i18n="kakao.f2">구간·고정식 단속 카메라, 회전·진출로, 도착 예정 시각·남은 거리·예상 배터리 통합 표시</li>
+            <li data-i18n="kakao.f3">목적지를 설정하지 않아도 전체 화면 안전운전·단속 안내 사용 가능 (iOS)</li>
+            <li data-i18n="kakao.f4">가로 전체 화면에서도 선택한 디지털·클래식 원형 계기판 스타일 그대로 유지 (iOS)</li>
+          </ul>
+          <div class="callout callout-neutral" data-i18n="kakao.note">
+            카카오내비 전체 화면 길안내와 휴게소 충전 현황은 한국 전용 기능입니다. 지도 및 경로 안내에는 위치 권한과 인터넷 연결이 필요합니다.
+          </div>
+        </div>
+        <div>
+          <div class="device-frame">
+            <img src="/images/drivecluster/kakao-full-navi.jpg" alt="KakaoNavi full-screen navigation mode in DriveCluster">
+          </div>
+          <p class="frame-caption" data-i18n="kakao.caption">카카오내비 가로 전체 화면 길안내 · 구간 단속 알림 · 하단 도착/배터리 요약 (한국 전용 · 시연용 예시)</p>
         </div>
       </div>
     </section>
@@ -338,9 +374,11 @@
         "styles.subtitle": "가로·세로 화면을 모두 지원하며, iOS에서는 속도계를 길게 눌러 디지털·클래식 원형 스타일을 전환하고 ‘현재 주행’ 패널에서 거리별 전력 소비량 그래프를 확인할 수 있습니다.",
         "styles.tabClassic": "클래식 원형 계기판",
         "styles.tabDigital": "디지털 계기판",
+        "styles.tabKakao": "카카오내비 전체 화면 (한국 전용)",
         "styles.tabTrip": "현재 주행 전비 그래프",
         "styles.capClassic": "바늘이 움직이는 클래식 원형 계기판 — 가로 전체 화면 내비게이션에도 동일 스타일이 적용됩니다. (iOS · 시연용 예시)",
         "styles.capDigital": "시인성 높은 디지털 계기판과 좌·우 정보 패널 구성 (시연용 예시)",
+        "styles.capKakao": "카카오내비 전체 화면 길안내 — 계기판·단속 카메라·회전 안내·도착 예정 시각·예상 배터리를 한 화면에 통합 (한국 전용 · 시연용 예시)",
         "styles.capTrip": "현재 주행의 주행거리, 경과 시간, 평균 전비(Wh/km · km/kWh)와 거리별 전력 소비량 그래프 (iOS)",
         "features.eyebrow": "Core Capabilities",
         "features.title": "기본 BLE 기능과 선택형 확장을 명확히 구분합니다",
@@ -357,6 +395,15 @@
         "feat.layoutDesc": "가로 2패널과 세로 상·하 패널 전환, 주간·야간·자동 화면 모드를 지원합니다. iPhone에서는 잠금 화면·Dynamic Island 실시간 현황(Live Activity)과 PiP를 활용할 수 있습니다.",
         "feat.titaTitle": "선택형 TITA 송신기 연동",
         "feat.titaDesc": "기본 계기판과 공기압은 TITA 없이도 동작합니다. TITA 송신기를 함께 연결하면 배터리·모터·브레이크 온도와 후측방 경고음 등 추가 항목을 함께 표시할 수 있습니다.",
+        "kakao.eyebrow": "Korea Exclusive · 카카오내비 연동",
+        "kakao.title": "카카오내비 전체 화면 길안내 & 단속 알림",
+        "kakao.desc": "한국 주행 환경에 맞춰 카카오내비 전체 화면 길안내를 지원합니다. 차량 순정 내비에 목적지를 입력하면 DriveCluster가 목적지를 받아 카카오내비로 경로를 안내하며, 계기판·구간/고정식 단속 카메라·회전 안내·도착 정보와 예상 배터리를 한 화면에 보여줍니다.",
+        "kakao.f1": "순정 내비 목적지 연동 — 목적지를 전달받아 카카오내비가 별도로 경로 탐색",
+        "kakao.f2": "구간·고정식 단속 카메라, 회전·진출로, 도착 예정 시각·남은 거리·예상 배터리 통합 표시",
+        "kakao.f3": "목적지를 설정하지 않아도 전체 화면 안전운전·단속 안내 사용 가능 (iOS)",
+        "kakao.f4": "가로 전체 화면에서도 선택한 디지털·클래식 원형 계기판 스타일 그대로 유지 (iOS)",
+        "kakao.note": "카카오내비 전체 화면 길안내와 휴게소 충전 현황은 한국 전용 기능입니다. 지도 및 경로 안내에는 위치 권한과 인터넷 연결이 필요합니다.",
+        "kakao.caption": "카카오내비 가로 전체 화면 길안내 · 구간 단속 알림 · 하단 도착/배터리 요약 (한국 전용 · 시연용 예시)",
         "charge.eyebrow": "Highway Charging · Korea (iOS)",
         "charge.title": "고속도로 다음 휴게소 충전기 현황을 주행 중에 바로",
         "charge.desc": "카카오내비로 고속도로를 안내받을 때 경로상 휴게소의 NACS·DC콤보 가용 대수와 전체 대수를 요약 표시합니다. 휴게소 목록을 펼치면 사업자별 가용 대수와 충전 출력(kW)까지 확인할 수 있습니다.",
@@ -415,9 +462,11 @@
         "styles.subtitle": "Supports both landscape and portrait layouts. On iOS, long-press the speedometer to switch between Digital and Classic Circular gauges, and track distance-based power consumption in the Current Trip panel.",
         "styles.tabClassic": "Classic Circular",
         "styles.tabDigital": "Digital Cluster",
+        "styles.tabKakao": "Full-Screen KakaoNavi (Korea Only)",
         "styles.tabTrip": "Current Trip Graph",
         "styles.capClassic": "Classic circular gauge with sweeping needle — also carries over to landscape full-screen navigation. (iOS · Demo data)",
         "styles.capDigital": "High-contrast digital speedometer with customizable side panels (Demo data)",
+        "styles.capKakao": "Full-screen KakaoNavi route guidance combining live speedometer, speed-camera alerts, turn guidance, ETA, and arrival battery (Korea only · Demo data)",
         "styles.capTrip": "Distance, elapsed time, average efficiency (Wh/km · km/kWh), and distance-based consumption chart (iOS)",
         "features.eyebrow": "Core Capabilities",
         "features.title": "Built-In BLE Essentials & Optional Hardware Expansion",
@@ -434,6 +483,15 @@
         "feat.layoutDesc": "Adaptive landscape 2-panel and portrait layouts with light/dark/auto themes. iPhone also supports Lock Screen / Dynamic Island Live Activity and Picture-in-Picture.",
         "feat.titaTitle": "Optional TITA Transmitter Support",
         "feat.titaDesc": "Core gauges and tire pressure work without TITA. Pair an optional TITA transmitter to unlock battery, motor, and brake temperatures plus blind-spot audio alerts.",
+        "kakao.eyebrow": "Korea Exclusive · KakaoNavi",
+        "kakao.title": "Full-Screen KakaoNavi Guidance & Speed Camera Alerts",
+        "kakao.desc": "Built for driving in South Korea, DriveCluster offers full-screen KakaoNavi guidance. Set a destination in your Tesla's built-in navigation and KakaoNavi calculates its own route—combining speed, turn-by-turn cards, speed camera alerts, ETA, and arrival battery in one full-screen view.",
+        "kakao.f1": "Tesla destination handoff — KakaoNavi calculates routes independently from the vehicle destination",
+        "kakao.f2": "Integrated speed-camera alerts, turn & exit guidance, ETA, remaining distance, and projected battery",
+        "kakao.f3": "Full-screen safety driving & camera alerts even without setting a destination (iOS)",
+        "kakao.f4": "Preserves your chosen Digital or Classic Circular gauge style in landscape full-screen mode (iOS)",
+        "kakao.note": "Full-screen KakaoNavi navigation and highway rest-area charger status are Korea-only features. Location permission and internet access are required.",
+        "kakao.caption": "Full-screen landscape KakaoNavi guidance with average-speed camera alert and bottom ETA/battery bar (Korea only · Demo data)",
         "charge.eyebrow": "Highway Charging · Korea (iOS)",
         "charge.title": "Upcoming Highway Charger Availability at a Glance",
         "charge.desc": "While navigating highways in Korea with KakaoNavi, see available vs. total NACS and DC Combo stalls at upcoming rest areas, or expand any stop to check operator output (kW).",
